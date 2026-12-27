@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: white;
+    background: linear-gradient(to bottom right, #2b6060, #2f2f2f);
+    background-color: #2f2f2f;
+    min-height: 100vh;
+}
+a {
+    color: #ffe08a;
+}
+a:focus-visible {
+    outline: 3px solid #ffe08a;
+    outline-offset: 3px;
+}
+.evitement {
+    position: absolute;
+    left: -9999px;
+}
+.evitement:focus {
+    left: 10px;
+    top: 10px;
+    background: #1f1f1f;
+    padding: 8px 12px;
+}
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 30px;
+    padding: 20px;
+}
+nav a {
+    color: white;
+}
+section, footer {
+    width: 1100px;
+    max-width: 92%;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+.presentation {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.presentation img {
+    width: 380px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+h1 {
+    font-size: clamp(36px, 6vw, 60px);
+    line-height: 1.15;
+    margin: 0 0 10px;
+}
+h2 {
+    font-size: 32px;
+}
+.metier {
+    font-size: 26px;
+    letter-spacing: 1px;
+    margin-top: 0;
+}
+.boutons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+.bouton {
+    display: inline-block;
+    padding: 12px 28px;
+    border: 2px solid white;
+    border-radius: 30px;
+    background: white;
+    color: #183f3f;
+    font-weight: bold;
+    text-decoration: none;
+}
+.bouton.secondaire, .bouton:hover {
+    background: transparent;
+    color: white;
+}
+.grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 0;
+    list-style: none;
+}
+.carte {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    padding: 20px 25px;
+}
+footer {
+    text-align: center;
+    padding: 20px 0;
+}
+@media (max-width: 800px) {
+    .presentation {
+        flex-direction: column;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
