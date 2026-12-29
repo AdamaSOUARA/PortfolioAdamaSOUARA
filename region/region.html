@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang='fr'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Koutiala</title>
+    <link rel='stylesheet' href='region.css'>
+</head>
+<body>
+    <div class="carte-visite">
+        <div class="bande-couleurs">
+            <span class="drapeau"></span>
+            <span class="vert"></span>
+            <span class="or"></span>
+            <span class="rouge"></span>
+        </div>
+        <h3> Adama Souara </h3>
+        <h4> Développer Web </h4>
+        <p> Bamako, Mali </p>
+        <p> contact@exemple-mali.ml </p>
+    </div>
+    <header>
+        <h1> Bienvenue à Koutiala ma région </h1>
+        <img src="rond-point.jpg" alt="image.jpg" width="500px">
+        <img src="carte.jpg" alt="image La carte de la région de koutiala">
+    </header>
+    <nav>
+        <ul>
+        <li><a href="#histoire"> Histoire </a></li>
+        <li><a href="#lieux"> Lieux à visiter </a></li>
+        <li><a href="#bonus"> Bonus </a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="histoire">
+            <h2> Histoire</h2>
+            <p> Koutiala est une ville et une commune urbaine du sud du Mali chef-lieu du cercle 
+                et de la région du même nom. Surnommée <strong>"la Capitale de l'or blanc"</strong> ,elle est une grande pôle agricole
+                et industriel lié à la culture du coton.
+            </p>
+            <img src="coton.jpg" alt="image.jpg" 400px>
+        </section>
+        <section id="lieux">
+            <h2> Les lieux à visiter </h2>
+            <ul>
+                <li><p><strong>Cascade de Kaniko,</strong></li> <br>
+                Situé à 12Km de Koutiala au village de Kaniko</p>
+                <img src="Kaniko1.jpg" alt="image.jpg" width="400px">
+                <img src="Kaniko2.jpg" alt="image.jpg" width="400px">
+                <li><p><strong>Caïmans sacrée de Wolobougou,</strong></li>
+                    sur la route Bla à environ 5 à 7 km au nord de Koutiala
+                </p>
+                <li><p><strong> Le parc Culturel et Touristique de Donko Bakoro,</strong></li>
+                    sur la route de San à la sortie de la ville sur 
+                    trois hectares, regroupants des monuments et des statuettes retraçant les us et les coutumes.
+                <div class="galerie">
+                <img src="donko1.jpg" alt="image.jpg" width="400px">
+                <img src="donko2.jpg" alt="image.jpg" width="400px">
+                <img src="donko3.jpg" alt="image.jpg" width="400px">
+                <img src="donko4.jpg" aalt="image.jpg" width="400px">
+                </div>
+            </ul>
+        </section>
+        <section id="bonus">
+            <h2> Bonus </h2>
+            <h3> Formulaire d'Inscription à une Formation </h3>
+            <form action="">
+                <label for="nom&prenom"> Nom et Prénom</label>
+                    <input type="text" id="nom" name="nom&prenom"><br>
+                <h4>Choisir une ville </h4>
+                <label for="ville"> Quel Ville: </label>
+                <select name="ville" id="ville"><br>
+                    <option value="#"> Choisir </option>
+                    <option value="Koutiala"> Koutiala </option>
+                    <option value="sikasso"> Sikasso </option>
+                    <option value="segou"> Ségou </option>
+                    <option value="bamako"> Bamako </option>
+                    <option value="autres"> Autres </option>
+                </select><br><br>
+                <label> Niveau </label><br>
+                    <input type="radio" id="debutant" name="niveau" value="débutant"> Débutant <br>
+                    <input type="radio" id="intermediaire" name="niveau" value="intermédiaire"> Intermédiaire <br>
+                    <input type="radio" id="avancé" name="niveau" value="avancé"> Avancer <br>
+                <h4>Formation Souhaitée </h4>
+                <label for="choix"> Choisir </label>
+                <select name="formation" id="choix">
+                    <option value="#"> Choisir </option>
+                    <option value="bureautique"> Informatique Bureautique </option>
+                    <option value="dev"> Développement Web et Mobile </option>
+                    <option value="éléctricité"> Eléctricité Bâtiment </option>
+                    <option value="solaire"> Installation solaire Photovoltaïque </option>
+                </select><br><br>
+                <label for="nom"> Votre Nom </label>
+                    <input type="text" id="nom" name="nom">
+                    <button type="button" onclick="saluer()"> Dire Bonjour ! </button>
+                    <p id="message"></p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <marquee behavior="" direction=""><p>&copy; 2026 - Ma ville Koutiala, frontière avec le Burkina Faso:
+            region-koutiala-mali
+        </p></marquee>
+    </footer>
+    <script>
+        function saluer(){
+            const nom = document.getElementById("nom").value.trim();
+            const message = document.getElementById("message");
+            if (nom === "") {
+                message.textContent = "Veuillez saisir votre nom.";
+            } else {
+                message.textContent = "Bonjour," + nom + "!" ;
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang='fr'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title> Saveurs de Bamako </title>
+    <link rel='stylesheet' href='style.css'>
+</head>
+<body>
+    <header>
+        <img src="image/Restau.jpg" alt="affiche du Restaurant Saveurs de Bamako" width="60px">
+        <h1> Restaurant Saveurs de Bamako </h1>
+        <nav>
+            <ul>
+                <li><a href="#accueil"> Accueil </a></li>
+                <li><a href="#carte"> Notre carte </a></li>
+                <li><a href="#prix"> Prix </a></li>
+                <li><a href="#informations"> Informations </a></li>
+                <li> <a href="#formulaire"> reservation </a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="accueil">
+            <h2> Bienvenue chez Saveurs de Bamako </h2>
+            <p> Notre restaurant Saveurs de Bamako propose une cuisine authentique aux mille saveurs.</p>
+            <div id="liste">
+            <h4> Nous proposons :</h4>
+            <ul> 
+                <li>Plats Traditionnels</li>
+                <li>Saveurs authentiques </li>
+                <li>Pour vos évenements</li>
+                <li>Options Végetarienes.</li>
+            </ul>
+            </div>
+            <img src="image/Restau1.webp" alt="image des plats" width="400px">
+        </section>
+        <section id="carte">
+            <h2> Notre Carte </h2>
+            <ul>
+                <li> Riz gras </li>
+                <li> Tô sauce gombo </li>
+                <li> Poulet braisé </li>
+                <li> Poisson grillé </li>
+                <li> Jus de bissap </li>
+                <li> Thé à la menthe </li>
+            </ul>
+        </section>
+        <section id="prix">
+        <h3> Tableau des Prix </h3>
+        <table border="1">
+            <tr>
+                <th> Plat </th>
+                <th> Prix </th>
+                <th> Catégorie </th>
+            </tr>
+            <tr>
+                <td> Riz Gras </td>
+                <td> 1 500 F CFA</td>
+                <td> Plat principal </td>
+            </tr>
+             <tr>
+                <td> Poulet braisé </td>
+                <td> 2 500 F CFA</td>
+                <td> Grillade </td>
+            </tr>
+             <tr>
+                <td> Poisson Grillé </td>
+                <td> 3 000 F CFA</td>
+                <td> Grillade </td>
+            </tr>
+             <tr>
+                <td> Jus bissap </td>
+                <td> 500 F CFA</td>
+                <td> Boisson </td>
+            </tr>
+        </table>
+        </section>
+        <section id="informations">
+            <h2> Comment commander ? </h2>
+            <ol>
+                <li> Choisir un plat </li>
+                <li> Passer la commande </li>
+                <li> Récuperer la commande </li>
+            </ol>
+            <h3> Notre lien en ligne </h3>
+            <p> Pour en savoir plus sur notre cuisine africain: <a href="https//www.wikipedia.org"> Consultez ici</a></p>
+        </section>
+        <section id="formulaire">
+        <h2> Formulaire de Réservation </h2>
+        <form>
+            <fieldset>
+            <label for="nom"> Nom </label>
+            <input type="text" id="nom" name="nom"><br><br>
+            <label for="prenom"> Prénom </label>
+            <input type="text" id="prenom" name="prenom"><br><br>
+            <label for="telephone"> Numémro de Téléphone </label>
+            <input type="tel" id="telephone" name="telephone"><br><br>
+            <label for="reservation"> Date de Reservation </label>
+            <input type="date" id="reservation" name="reservation"><br><br>
+            <label for="number"> Nombre de Personne </label>
+            <input type="number" id="Personne" name="personne"><br><br>
+            <label for="radio"> Sur place ou Emporter? </label><br><br>
+            <input type="radio" name="mode_commande" value="place"> Sur Place <br><br>
+            <input type="radio" name="mode_commande" value="emporter"> A Emporter  <br><br><br>
+            <h3> Plat Souhaitée</h3>
+            <label for="menu"> Choisir </label>
+            <select name="choisir" id="choisir">
+            <option value="">Choisir un plat</option>
+            <option value="riz"> Riz gras </option>
+            <option value="Tô"> Tô sauce gombo </option>
+            <option value="poulet"> Poulet braisé </option>
+            <option value="poisson"> Poisson grillé </option>
+            <option value="jus"> Jus de bissap </option>
+            <option value="the">Thé à la menthe </option>
+            </select><br><br>
+            <label for="message"> Message </label>
+            <textarea name="message" id="message">  </textarea><br>
+            <button type="submit"> Envoyer </button>
+            </fieldset>
+        </form>
+        </section>
+    </main>
+    <footer>
+
+        <p>Adresse: Hamdallaye Aci 2000 près du monument Samaba   </p>
+        <p>Téléphone: <a href="tel:+22378741823">78 74 18 23</a></p>
+        <p>E-mail: <a href="mailto:contact@saveursdebamako.com">contact@saveursdebamako.com</a></p>
+        <p class="Slogan"> <strong> << Goût, Tradition, Partage >> </strong> </p>
+    </footer>
+</body>
+</html>

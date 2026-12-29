@@ -1,0 +1,134 @@
+/*body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.carte-visite {
+    width: 320px;
+    padding: 25px;
+    margin: 20px;
+    border: 3px solid #14B53A;
+    border-radius: 12px;
+    box-shadow: 0 4px  10px rgba(0,0 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s border-color 0.3s ease ;
+}
+.carte-visite:hover {
+    transform: translateY( -8px);
+    border-color: #CE1126;
+    box-shadow: 0 10px 20px rgba(252, 20 10);
+}
+.drapeau {
+    display: flex;
+    height: 8px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    overflow: hidden;
+}
+.vert {
+    flex: 1;
+    background-color: #14B53A;
+
+}
+.or {
+    flex: 1;
+    background-color: #FCD116;
+}
+.rouge {
+    flex: 1;
+    background-color: #CE1126;
+}
+h1 {
+    margin: 0 0 8px 0;
+    color: #14B53A;
+    font-size: 24px;
+}
+h2 {
+    margin: 0 0 15px 0;
+    color: #d4ac0d;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+p {
+    margin: 5px 0;
+    color: #333333;
+    font-size: 14px;
+}*/
+ #body{ 
+    font-family: Arial, sans-serif ;
+    margin: 0;
+    line-height: 1. 6;
+}
+.carte-visite {
+    width: 320px;
+    padding: 25px;
+    margin: 20px;
+    border: 3px solid #14B53A;
+    border-radius: 12px;
+    box-shadow: 0 4px  10px rgba(0,0 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s border-color 0.3s ease ;
+}
+.carte-visite:hover {
+    transform: translateY( -8px);
+    border-color: #CE1126;
+    box-shadow: 0 10px 20px rgba(252, 20 10);
+}
+header{
+    background: #14B53A;
+    color: white;
+    text-align: center;
+}
+nav{
+    background: #FCD116;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: #222;
+    margin: 0 12px;
+    font-weight: bold;
+    text-decoration: none;
+}
+main{
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 16px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+footer{
+    background: #CE1126;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+#bonus{
+    margin-top: 30px;
+    padding: 16px;
+    background-color: #f3f3f3;
+    border-radius: 8px;
+}
+/*h1 {
+    margin: 0 0 8px 0;
+    color: #14B53A;
+    font-size: 24px;
+}
+h2 {
+    margin: 0 0 15px 0;
+    color: #d4ac0d;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+p {
+    margin: 5px 0;
+    color: #333333;
+    font-size: 14px;
+}
